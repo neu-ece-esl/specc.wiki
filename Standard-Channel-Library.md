@@ -4,7 +4,7 @@ The interfaces and channels listed in the following sections can be expected to 
 
 Examples of standard channel usage are found in: ```$SPECC/examples/sync```
 
-SpecC [LRM](https://nuforge.coe.neu.edu/gf/download/wikifiles/24/571/SpecC_LRM_20_wBm.pdf) Appendix B2 describes the channel semantics as follows:
+SpecC [LRM](https://github.com/neu-ece-esl/specc/raw/master/doc/SpecC_LRM_20_wBm.pdf) Appendix B2 describes the channel semantics as follows:
 
 # Semaphore channel
 
