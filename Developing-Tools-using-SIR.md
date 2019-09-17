@@ -25,6 +25,3 @@ Layer 1 (scc internal access)
 
 /home/student/specc/public_html/sce/sir_doc_doxygen/Layer1/index.html
 
-# Using Eclipse for API Exploration
-
-Create new checkout of scc. Create project in Eclipse for scc. Open properties of the project under development. Under "References" check  the SCC project. Now, auto completion should work for the SIR API.
