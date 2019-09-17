@@ -17,7 +17,7 @@ This will open the SCE window. You can get online help at any time through the h
 
 - SCE Manual [html](http://www.ece.neu.edu/~specc/sce/sce-manual/), ```$SPECC/doc/SCE_Manual```
 - SCE Specification Reference Manual ```$SPECC/doc/SpecRM.pdf```
-- SCE Database Reference Manual ```$SPECC/doc/DBRM.pdf
+- SCE Database Reference Manual ```$SPECC/doc/DBRM.pdf```
 - SpecC Language Reference Manual SpecC_LRM_20_wBm.pdf, ```$SPECC/doc/SpecC_LRM.pdf```
 
 # SCE Tutorial
