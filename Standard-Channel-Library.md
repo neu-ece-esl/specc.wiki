@@ -14,11 +14,14 @@ Purpose: Protected access to shared resources
 
 ## Synopsis
 
+~~~ Java
 interface i semaphore {
-void release(void); void acquire(void); bool attempt(void);
+  void release(void); void acquire(void); bool attempt(void);
 };
 
 channel c semaphore(in const unsigned long c) implements i semaphore;
+~~~
+
 
 ## Semantics
 
@@ -46,6 +49,7 @@ Purpose: Mutually exclusive access to a shared resource; binary semaphore
 
 Synopsis
 
+~~~ Java 
 interface i semaphore
 
 { void release(void); void acquire(void); bool attempt(void);
@@ -53,6 +57,7 @@ interface i semaphore
 };
 
 channel c mutex implements i semaphore;
+~~~
 
 ## Semantics
 
@@ -78,13 +83,14 @@ Purpose: Protected access to a critical section
 
 ## Synopsis
 
+~~~ Java
 interface i critical section
-
 {
 
 void enter(void); void leave(void); };
 
 channel c critical section implements i critical section;
+~~~
 
 ## Semantics
 
