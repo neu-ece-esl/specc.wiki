@@ -59,7 +59,7 @@ void send_word(int Word)/* internal sender routine */
 The above code shows how the designer could insert debug calls into the channel's send_word method. All of the debug code is wrapped in the conditional compile section that begins with #ifdef DEBUG. Here, we make use of a combination of the print_now, print_active_path, and print_current_path debug functions. Similar debug code is also added to the receive_word channel  
 method.
 
-## With this debug code added, the designer can rapidly verify that the basic operations are working correctly. That is, that behavior s is acting as the sender and that behavior r is acting as the receiver, with channel c serving as the communication channel. The following shows an excerpt of the output of the design running with debugging enabled. As we can see, Main.s calls Main.c.send_word on a regular basis -- every 10 ps -- and Main.r calls Main.c.receive_word also on a regular basis. The design appears to be functioning correctly.
+With this debug code added, the designer can rapidly verify that the basic operations are working correctly. That is, that behavior s is acting as the sender and that behavior r is acting as the receiver, with channel c serving as the communication channel. The following shows an excerpt of the output of the design running with debugging enabled. As we can see, Main.s calls Main.c.send_word on a regular basis -- every 10 ps -- and Main.r calls Main.c.receive_word also on a regular basis. The design appears to be functioning correctly.
 
 ~~~
 Time: 2270 in C::send_word The active behavior is: Main.s The current channel is: Main.c  
@@ -72,10 +72,11 @@ Time: 2300 in C::send_word The active behavior is: Main.s The current channel is
 Time: 2300 in C::receive_word The active behavior is: Main.r The current channel is: Main.c  
 Time: 2310 in C::send_word The active behavior is: Main.s The current channel is: Main.c  
 Time: 2310 in C::receive_word The active behavior is: Main.r The current channel is: Main.c ~~~
+~~~
 
 ## Recording and Displaying Signal Waveforms
 
- There is a another way to trace every signal defined in the behaviors of your design. By adding **'-G', '-Tvcd'** in the scc compiler option, after compiling and running the simulation, the execution will produce a '.vcd' file which is a simulation log file. This file records of simulation time changes as well as changes of values of variables in the system. Using GTKWave, which is free waveform viewer, it can parse this simulation log and create a graph of the variables values as a function of time. Following is a screen shot of the waveform from **'.vcd'** file. The given example is a simulation result for a 3x3 network on chip mesh. This graph shows a packet transmission from Router 4 to Router 2, which pass through Router 5\. The packet length is 10\. In this figure, designer can follow exactly the packet transmission from this GUI and it's easier to detect the bug if there is any.
+There is a another way to trace every signal defined in the behaviors of your design. By adding **'-G', '-Tvcd'** in the scc compiler option, after compiling and running the simulation, the execution will produce a '.vcd' file which is a simulation log file. This file records of simulation time changes as well as changes of values of variables in the system. Using GTKWave, which is free waveform viewer, it can parse this simulation log and create a graph of the variables values as a function of time. Following is a screen shot of the waveform from **'.vcd'** file. The given example is a simulation result for a 3x3 network on chip mesh. This graph shows a packet transmission from Router 4 to Router 2, which pass through Router 5\. The packet length is 10\. In this figure, designer can follow exactly the packet transmission from this GUI and it's easier to detect the bug if there is any.
 
 ~~~ sh
 scc Design -sc2out -g -G -Tvcd
