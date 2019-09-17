@@ -4,7 +4,18 @@ This wiki site records information on how to edit and debug SpecC code. Please f
 
 ## Accessing SpecC/SCE at Northeastern
 
-The SpecC compilers and the SCE toolchain are installed on the Linux machines in the Engineering Computing Center of the College of Engineering (room 274 SNELL). The lab is open, and you can work on these machines locally (use your COE account). Alternatively, you can use the tools remotely as described in [RemoteAccess](https://nuforge.coe.neu.edu/gf/project/support/wiki/?pagename=RemoteAccess).
+The SpecC compilers and the SCE toolchain are installed on the Linux machines in the Engineering Computing Center of the College of Engineering. You can get a Linux remote desktop session using the [COE VLAB](http://help.coe.neu.edu/coehelp/index.php/VLAB). Use the *Linux_lab* cluster. The desktop session is helpful when using graphical output.
+
+Alternatively, you can use these machines remotely through ssh (replace <UserName> with your user name): 
+
+~~~
+ssh -X <UserName>@gateway.coe.neu.edu
+~~~
+
+In case you do not have an ssh client on your Windows machine (MAC and Linux have them anyway), try [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+
+For future uses, you will also need an X server running on your machine in order to display graphical output on your local Windows machine (MAC and Linux are covered automatically). If  you do not have an X server installed, try [VcXsrv](https://sourceforge.net/projects/vcxsrv/). You can also use [MobaXterm](https://mobaxterm.mobatek.net/) which combines SSH terminal, file transfer and an XServer.
+
 
 ## First Steps
 
