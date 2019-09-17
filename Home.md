@@ -8,19 +8,19 @@ The SpecC compilers and the SCE toolchain are installed on the Linux machines in
 
 ## First Steps
 
-The following [<u>Intro</u>](/gf/project/specc/wiki/?pagename=Intro) describes basic usage of the SpecC compiler and guides through an Hello World example.
+The following [[Intro]] describes basic usage of the SpecC compiler and guides through an Hello World example.
 
-The SCE toolchain uses the SpecC compiler and implements a top-down design methodology. Follow the [<u>sceIntro</u>](/gf/project/specc/wiki/?pagename=sceIntro) for starting with SCE.
+The SCE toolchain uses the SpecC compiler and implements a top-down design methodology. Follow the [[sceIntro]] for starting with SCE.
 
 ## Code Development Environments
 
 As any language, SpecC could be written in any text editor such as vi or notepad. However, this bare metal editing can be cumbersome if it comes to compiling the code and hunting for bugs. The following list discusses how to expand commonly used editors/[IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment "Wikipedia IDE") for use with [SpecC](http://en.wikipedia.org/wiki/SpecC "SpecC").
 
-*   <span style="color: rgb(0, 51, 102);" class="Apple-style-span">[<u>Emacs</u>](/gf/project/specc/wiki/?pagename=Emacs)</span>
-*   [<u>Eclipse</u>](/gf/project/specc/wiki/?pagename=Eclipse)
-*   [<u>Notepad++</u>](/gf/project/specc/wiki/?pagename=Notepad%2B%2B)
+*   [[Emacs]]
+*   [[Eclipse]]
+*   [[Notepad++]]
 
-## <span style="font-size: 12px; font-weight: normal;" class="Apple-style-span"><span style="font-size: 20px; font-weight: bold;" class="Apple-style-span">Debugging and Tracing</span></span>
+## Debugging and Tracing 
 
 Any SpecC design can be debugged identical to any c++ code using a debugger like [gdb](http://www.gnu.org/software/gdb/) or any of its variants integrated into your favorite IDE. For some basic guidance in how to approach the debugging, please check the following pages.
 
