@@ -1,6 +1,6 @@
 ## 1) Setting the Environment (EVERY LOGIN)
 
-Once you have logged into one of the COE Linux machines (locally or [remotely](https://nuforge.coe.neu.edu/gf/project/support/wiki/?pagename=RemoteAccess)), you need to source “setup.csh” or “setup.sh” located at ```/ECEnet/Apps1/sce/20121009/bin/``` depending on whether your shell is a [t]csh or bash. The default shell is the tcsh. You can identify the shell type by using the ‘SHELL’ environment variable:
+After logging in, you need to source “setup.csh” or “setup.sh” located at ```/ECEnet/Apps1/sce/20121009/bin/``` depending on whether your shell is a [t]csh or bash. The default shell is the tcsh. You can identify the shell type by using the ‘SHELL’ environment variable:
 
 ~~~
 echo $SHELL
