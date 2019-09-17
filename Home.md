@@ -4,9 +4,7 @@ This wiki site records information on how to edit and debug SpecC code. Please f
 
 ## Accessing SpecC/SCE at Northeastern
 
-The SpecC compilers and the SCE toolchain are installed on the Linux machines in the Engineering Computing Center of the College of Engineering. You can get a Linux remote desktop session using the [COE VLAB](http://help.coe.neu.edu/coehelp/index.php/VLAB). Use the *Linux_lab* cluster. The desktop session is helpful when using graphical output.
-
-All off-campus access requires using [Northeatern VPN](https://vpn.northeastern.edu).
+The SpecC compilers and the SCE toolchain are installed on the Linux machines in the Engineering Computing Center of the College of Engineering. You can get a Linux remote desktop session using the [COE VLAB](http://help.coe.neu.edu/coehelp/index.php/VLAB). Use the *Linux_lab* cluster. The desktop session is helpful when using graphical output. All off-campus access (VLAB and ssh) requires using [Northeatern VPN](https://vpn.northeastern.edu).
 
 Alternatively, you can use these machines remotely through ssh (replace <UserName> with your user name): 
 
