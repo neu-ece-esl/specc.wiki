@@ -1,5 +1,3 @@
-### Developing Tools using SIR
-
 # Overview
 
 The SpecC compiler and other SpecC tools use the SIR as their internal data structure to store, maintain and modify the design models. Also, the SIR is used to read and write designs from/to external files which can be in readable text or in binary format. Readable text files containing SpecC source code usually end with .sc, whereas binary SpecC files have the suffix .sir and therefore are simply referred to as SIR files.
