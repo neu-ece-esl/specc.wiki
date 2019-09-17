@@ -50,10 +50,8 @@ Purpose: Mutually exclusive access to a shared resource; binary semaphore
 Synopsis
 
 ~~~ Java 
-interface i semaphore
-
-{ void release(void); void acquire(void); bool attempt(void);
-
+interface i semaphore { 
+  void release(void); void acquire(void); bool attempt(void);
 };
 
 channel c mutex implements i semaphore;
@@ -84,10 +82,9 @@ Purpose: Protected access to a critical section
 ## Synopsis
 
 ~~~ Java
-interface i critical section
-{
-
-void enter(void); void leave(void); };
+interface i critical section {
+ void enter(void); void leave(void); 
+};
 
 channel c critical section implements i critical section;
 ~~~
@@ -114,13 +111,12 @@ Purpose: Barrier synchronization, rendezvous
 
 ## Synopsis
 
-interface i barrier
-
-{
-
-void barrier(void); };
-
+~~~ Java
+interface i barrier {
+  void barrier(void); 
+};
 channel c barrier(in unsigned long N) implements i barrier;
+~~~
 
 ## Semantics
 
@@ -142,15 +138,12 @@ Purpose: Modeling Petri nets with consumers and producers
 
 ## Synopsis
 
-interface i consumer
+~~~ Java
+interface i consumer {
+  void consume(unsigned long n); 
+};
 
-{
-
-void consume(unsigned long n); };
-
-interface i producer
-
-{
+interface i producer {
 
 void produce(unsigned long n); };
 
@@ -161,6 +154,7 @@ interface i token
 void produce(unsigned long n); void consume(unsigned long n); };
 
 channel c token implements i producer, i consumer, i token;
+~~~
 
 ## Semantics
 
@@ -192,27 +186,29 @@ Purpose: Type-less, fixed-size queue for use with any number of senders and rece
 
 ## Synopsis
 
-interface i sender
+~~~ Java
+interface i sender {
+ void send(void *d, unsigned long l); 
+};
 
-{ void send(void *d, unsigned long l); };
+interface i receiver{
+ void receive(void *d, unsigned long l); 
+};
 
-interface i receiver
-
-{ void receive(void *d, unsigned long l); };
-
-interface i tranceiver
-
-{ void send(void *d, unsigned long l); void receive(void *d, unsigned long l);
-
+interface i tranceiver{
+ void send(void *d, unsigned long l); 
+ void receive(void *d, unsigned long l);
 };
 
 channel c queue(in const unsigned long size) implements i sender, i receiver, i tranceiver;
+~~~
 
 ### Parameters :
 
+~~~ Java
 void *d : Data pointer
-
 unsigned long l : length of the data
+~~~
 
 ## Semantics
 
@@ -252,21 +248,18 @@ Purpose: Safe one-way synchronization between a sender and a receiver
 
 ## <font size="5">Synopsis</font>
 
-interface i receive
+~~~ Java
+interface i receive {
+   void receive(void);
+}; 
 
-{
-
-void receive(void);
-
-}; interface i send
-
-{
-
+interface i send {
 void send(void);
+}; 
 
-}; channel c handshake implements i send, i receive;
+channel c handshake implements i send, i receive;
 
-## <font size="5">Semantics</font>
+## Semantics
 
 (a) A thread connected to the interface _i send_ acts as a sender.
 
@@ -292,21 +285,18 @@ void send(void);
 
 Purpose: 2-way handshake channel for type-less data transfer from a sender to a receiver
 
-## <font size="5">Synopsis</font>
+## Synopsis
 
-interface i sender
+~~~ Java
+interface i sender {
+ void send(void *d, unsigned long l);
+}; 
 
-{
-
-void send(void *d, unsigned long l);
-
-}; interface i receiver
-
-{
-
-void receive(void *d, unsigned long l);
-
-}; channel c double handshake implements i sender, i receiver;
+interface i receiver {
+  void receive(void *d, unsigned long l);
+}; 
+channel c double handshake implements i sender, i receiver;
+~~~
 
 ### Parameters :
 
