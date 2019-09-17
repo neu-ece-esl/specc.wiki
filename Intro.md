@@ -1,6 +1,6 @@
 ## 1) Setting the Environment (EVERY LOGIN)
 
-After logging in, you need to source “setup.csh” or “setup.sh” located at ```/ECEnet/Apps1/sce/20121009/bin/``` depending on whether your shell is a [t]csh or bash. The default shell is the tcsh. You can identify the shell type by using the ‘SHELL’ environment variable:
+After logging in, you need to source “setup.csh” or “setup.sh” located at ```/ECEnet/Apps1/sce/latest/bin/``` depending on whether your shell is a [t]csh or bash. The default shell is the tcsh. You can identify the shell type by using the ‘SHELL’ environment variable:
 
 ~~~
 echo $SHELL
@@ -9,7 +9,7 @@ echo $SHELL
 Then we can source the setup file as follows:
 
 ~~~
-source /ECEnet/Apps1/sce/20121009/bin/setup.csh
+source /ECEnet/Apps1/sce/latest/bin/setup.csh
 ~~~
 
 After sourcing the setup file, you are ready to run the SpecC compiler ```scc``` at your command line:
