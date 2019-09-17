@@ -6,6 +6,8 @@ This wiki site records information on how to edit and debug SpecC code. Please f
 
 The SpecC compilers and the SCE toolchain are installed on the Linux machines in the Engineering Computing Center of the College of Engineering. You can get a Linux remote desktop session using the [COE VLAB](http://help.coe.neu.edu/coehelp/index.php/VLAB). Use the *Linux_lab* cluster. The desktop session is helpful when using graphical output.
 
+All off-campus access requires using [Northeatern VPN](https://vpn.northeastern.edu).
+
 Alternatively, you can use these machines remotely through ssh (replace <UserName> with your user name): 
 
 ~~~
@@ -47,7 +49,7 @@ Happy debugging!
 ## SpecC Language
 
 *   Tutorial SpecC SLDL and the design methodology [part 1](http://www.cecs.uci.edu/%7Edoemer/publications/ESC_02_1.pdf ),  [part 2](http://www.cecs.uci.edu/%7Ecad/publications/conferences/2000-04/esc02.349.pdf ) 
-*   SpecC  Language Reference Manual (LRM) [pdf](https://nuforge.coe.neu.edu/gf/download/wikifiles/24/571/SpecC_LRM_20_wBm.pdf)
+*   SpecC  Language Reference Manual (LRM) [pdf](https://github.com/neu-ece-esl/specc/raw/master/doc/SpecC_LRM_20_wBm.pdf)
 *   [[Standard Channel Library]]
 
 ## System-on-Chip Environment (SCE)
@@ -69,4 +71,4 @@ Happy debugging!
 
 # Miscellaneous Topics
 
-*   [Shapes template](https://nuforge.coe.neu.edu/gf/download/wikifiles/24/573/SpecC.v1.1.vss) for Visio 2007 provide the basic object for SpecC pictures. Thanks to Scott Weiner (F09). If you have suggestions and extensions, please let me know -- they will help other students.
+*   [Shapes template](https://github.com/neu-ece-esl/specc/raw/master/doc/SpecC.v1.1.vss) for Visio 2007 provide the basic object for SpecC pictures. Thanks to Scott Weiner (F09). If you have suggestions and extensions, please let me know -- they will help other students.
