@@ -13,7 +13,7 @@ Due to these issues, direct use of kernel methods should be avoided whenever pos
 For the SpecC tool programmer, the Hierarchy Layer and its API provides the right level of abstraction. Here, the API layer 2 offers easy-to-use  
 methods which guarantee consistency of the data structure after each call (even in case of errors). Guaranteed consistency means that the design is a valid and legal SpecC model at any time. Syntactic and semantic checking is performed for every call. If an operation fails, an error is reported to the caller and the SIR data structure is left unmodified (unless otherwise documented). Memory allocation/deallocation is automatically performed with the creation and deletion of objects.
 
-Please see the complete SIR documentation in the development documents folder](https://nuforge.coe.neu.edu/gf/project/specc/docman/?subdir=25).
+Please see the complete SIR documentation in the development documents folder.
 
 # API Description / Doxygen
 
