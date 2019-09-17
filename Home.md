@@ -17,7 +17,7 @@ The SCE toolchain uses the SpecC compiler and implements a top-down design metho
 As any language, SpecC could be written in any text editor such as vi or notepad. However, this bare metal editing can be cumbersome if it comes to compiling the code and hunting for bugs. The following list discusses how to expand commonly used editors/[IDEs](http://en.wikipedia.org/wiki/Integrated_development_environment "Wikipedia IDE") for use with [SpecC](http://en.wikipedia.org/wiki/SpecC "SpecC").
 
 *   [[Emacs]]
-*   [[Notepad++]]
+*   [Notepad++](https://github.com/neu-ece-esl/specc/wiki/Notepad-Plus-Plus)
 
 ## Debugging and Tracing 
 
