@@ -54,7 +54,6 @@ Happy debugging!
 
 *   GUI Tester API [link](http://www.ece.neu.edu/~specc/sce/scetester.html)
 *   Repository Layout and Rules [[repoRules]]
-*   Using SCE - Latest on COE machines [[sceLatestCOE]]
 *   [[Developing Tools using SIR]]
 
 # Miscellaneous Topics
