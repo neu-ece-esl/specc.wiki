@@ -1,12 +1,10 @@
-# SpecC Standard Channel Library
-
 The SpecC standard channel library provides well-known mechanisms for synchronization, resource management and communication.            
 
 The interfaces and channels listed in the following sections can be expected to be part of any SpecC language implementation. Furthermore, each of these interfaces and channels can be expected to be available for import into any design, by using the interface or channel name as argument to the import declaration.
 
 Examples of standard channel usage are found in: ```$SPECC/examples/sync```
 
-# SpecC [LRM](https://nuforge.coe.neu.edu/gf/download/wikifiles/24/571/SpecC_LRM_20_wBm.pdf) Appendix B2 describes the channel semantics as follows:
+SpecC [LRM](https://nuforge.coe.neu.edu/gf/download/wikifiles/24/571/SpecC_LRM_20_wBm.pdf) Appendix B2 describes the channel semantics as follows:
 
 # Semaphore channel
 
@@ -159,25 +157,15 @@ channel c token implements i producer, i consumer, i token;
 ## Semantics
 
 (a) _i consumer _represents a consumer interface to a token channel as known from Petri nets. Each connected thread acts as a consumer.
-
 (b) _i producer _represents a producer interface to a token channel as known from Petri nets. Each connected thread acts as a producer.
-
 (c) _i token _represents a general interface to a token channel as known from Petri nets. Each connected thread may act as both, a consumer and/or producer.
-
 (d) A consumer calls _consume(n)_ to consume _n_ tokens.
-
 (e) A call to _consume()_ will return immediately if the requested number of tokens is already present, consuming those tokens.
-
 (f) A call to _consume()_ will block the caller if not enough tokens are present, until a sufficient number of tokens has been produced.
-
 (g) Calling _consume()_ may suspend the calling thread indefinitely.
-
 (h) A producer calls _produce(n)_ to produce _n_ tokens.
-
 (i) A call to _produce()_ will produce the given number of tokens and immediately return.
-
 (j) One token channel instance may be used multiple times and with multiple consumers and/or producers.
-
 (k) If used for production and consumption by the same thread, the thread may consume its own tokens.
 
 # Queue channel
@@ -213,40 +201,26 @@ unsigned long l : length of the data
 ## Semantics
 
 (a) A thread connected to the interface _i sender_ acts as a sender.
-
 (b) A thread connected to the interface _i receiver_ acts as a receiver.
-
 (c) A thread connected to the interface _i tranceiver_ acts as a tranceiver. In other words, it may act as a sender, receiver, or both.
-
 (d) A call to _send()_ sends out a packet of data to a connected channel.
-
 (e) Calling _send()_ may suspend the calling thread indefinitely.
-
 (f) A call to _receive()_ receives a packet of data from a connected channel.
-
 (g) Calling _receive()_ may suspend the calling thread indefinitely.
-
 (h) Data packets are typeless (represented by an array of bytes) and may vary in size for separate calls to _send()_ and _receive()_.
-
 (i) The queue channel _i queue_ operates in first-in-first-out (FIFO) mode.
-
 (j) One channel instance is required for each queue.
-
 (k) Multiple threads may use the same channel instance.
-
 (l) The size (number of bytes) of the queue must be specified at the time of the channel instantiation. The data packet size must not be larger than the specified size of the queue.
-
 (m) If different packet sizes are used with the same queue, a receiver may receive only partial or multiple packets depending on the requested packet size.
-
 (n) If insufficient space is available in the queue, _send()_ will suspend the calling thread until sufficient space becomes available.
-
 (o) If insufficient data is available in the queue, _receive()_ will suspend the calling thread until sufficient data becomes available.
 
-# <font size="6">Handshake channel</font>
+# Handshake channel
 
 Purpose: Safe one-way synchronization between a sender and a receiver
 
-## <font size="5">Synopsis</font>
+## Synopsis
 
 ~~~ Java
 interface i receive {
@@ -258,30 +232,22 @@ void send(void);
 }; 
 
 channel c handshake implements i send, i receive;
+~~~
 
 ## Semantics
 
 (a) A thread connected to the interface _i send_ acts as a sender.
-
 (b) A thread connected to the interface _i receive_ acts as a receiver.
-
 (c) A call to _receive()_ lets the receiver wait for a handshake from the sender.
-
 (d) If a handshake is present at the time of _receive()_, the call to _receive()_ will immediately return.
-
 (e) If no handshake is present at the time of _receive()_, the calling thread is suspended until the sender sends the handshake. Then, the receiver will resume its execution.
-
 (f) Calling _receive()_ may suspend the calling thread indefinitely.
-
 (g) A call to _send()_ sends a handshake to the receiver. If the receiver is waiting at the time of the _send()_, it will wake up and resume its execution. Otherwise, the handshake is stored until the receiver calls _receive()_.
-
 (h) Calling _send()_ will not suspend the calling thread.
-
 (i) The behavior is undefined if _send()_ is called successively without any calls to _re­ceive()_.
-
 (j) Only one sender and one receiver may use the channel at any time. Otherwise, the behavior is undefined.
 
-# <font size="6">Double handshake channel</font>
+# Double handshake channel
 
 Purpose: 2-way handshake channel for type-less data transfer from a sender to a receiver
 
@@ -300,32 +266,22 @@ channel c double handshake implements i sender, i receiver;
 
 ### Parameters :
 
+~~~ Java
 void *d : Data pointer
-
 unsigned long l : length of the data
-
-## <font size="5">Semantics</font>
+~~~
+## Semantics
 
 (a) A thread connected to the interface _i sender_ acts as a sender.
-
 (b) A thread connected to the interface _i receiver_ acts as a receiver.
-
 (c) A call to _send()_ sends out a packet of data to a connected channel.
-
 (d) Calling _send()_ may suspend the calling thread indefinitely.
-
 (e) A call to _receive()_ receives a packet of data from a connected channel.
-
 (f) Calling _receive()_ may suspend the calling thread indefinitely.
-
 (g) Data packets are typeless (represented by an array of bytes) and may vary in size for separate calls to _send()_ and _receive()_.
-
 (h) The channel _c double handshake_ operates in rendezvous fashion. A call to _send()_ will suspend the sender until the receiver calls _receive()_, and vice versa. When both communicating parties are ready, data is transferred from the sender to the receiver and both can resume their execution.
-
 (i) Exactly one receiver and one sender thread may use the same channel instance. If used by more than one sender or receiver, the behavior of the channel is undefined.
-
 (j) The same channel instance may be used multiple times in order to transfer multiple data packets from the sender to the receiver.
-
 (k) If different packet sizes are used with the same channel, the user has to ensure that the data size of the sender always matches the data size expected by the receiver. It is an error if the sizes in a transaction don’t match.
 
 ## Typed Data Channels 
