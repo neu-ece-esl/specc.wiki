@@ -1,4 +1,19 @@
-## 1) Setting the Environment (EVERY LOGIN)
+# 1. Accessing SpecC/SCE at Northeastern
+
+The SpecC compilers and the SCE toolchain are installed on the Linux machines in the Engineering Computing Center of the College of Engineering. You can get a Linux remote desktop session using the [COE VLAB](http://help.coe.neu.edu/coehelp/index.php/VLAB). Use the *Linux_lab* cluster. The desktop session is helpful when using graphical output. All off-campus access (VLAB and ssh) requires using [Northeatern VPN](https://vpn.northeastern.edu).
+
+Alternatively, you can use these machines remotely through ssh (replace <UserName> with your user name): 
+
+~~~
+ssh -X <UserName>@gateway.coe.neu.edu
+~~~
+
+In case you do not have an ssh client on your Windows machine (MAC and Linux have them anyway), try [putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html)
+
+For future uses, you will also need an X server running on your machine in order to display graphical output on your local Windows machine (MAC and Linux are covered automatically). If  you do not have an X server installed, try [VcXsrv](https://sourceforge.net/projects/vcxsrv/). You can also use [MobaXterm](https://mobaxterm.mobatek.net/) which combines SSH terminal, file transfer and an XServer.
+
+
+# 2. Setting the Environment (EVERY LOGIN)
 
 After logging in, you need to source “setup.csh” or “setup.sh” located at ```/ECEnet/Apps1/sce/latest/bin/``` depending on whether your shell is a [t]csh or bash. The default shell is the tcsh. You can identify the shell type by using the ‘SHELL’ environment variable:
 
@@ -26,7 +41,7 @@ man <_command_>
 
 The installation directory of the SpecC tool set can be accessed using the environment variable ```$SPECC```
 
-## 2) Hello World Example
+# 3. Hello World Example
 
 The below procedure walks you through a simple “Hello World” SpecC example:
 
