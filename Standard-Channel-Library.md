@@ -2,7 +2,8 @@ The SpecC standard channel library provides well-known mechanisms for synchroniz
 
 The interfaces and channels listed in the following sections can be expected to be part of any SpecC language implementation. Furthermore, each of these interfaces and channels can be expected to be available for import into any design, by using the interface or channel name as argument to the import declaration.
 
-Examples of standard channel usage are found in: ```$SPECC/examples/sync```
+Examples of standard channel usage are found in: ```$SPECC/examples/sync```. 
+The implementation is available at  ```$SPECC/import```
 
 SpecC [LRM](https://github.com/neu-ece-esl/specc/raw/master/doc/SpecC_LRM_20_wBm.pdf) Appendix B2 describes the channel semantics as follows:
 
@@ -261,7 +262,3 @@ unsigned long l : length of the data
 ## Typed Data Channels 
 
 [example](http://www.ece.neu.edu/%7Eschirner/projects/sce/attach/51391805/lect4_example.tar__0.gz)
-
-## Source Code
-
-The implementation of  all the  specc channel is available at  $SPECC/import
