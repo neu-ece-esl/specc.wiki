@@ -40,7 +40,7 @@ Happy debugging!
 
 *   System-on-Chip Environment (SCE) implements design methodology [Overview Article](http://www.hindawi.com/getarticle.aspx?doi=10.1155/2008/647953)
 *   SCE Intro: [[sceIntro]]
-*   SCE Tutorial [html](http://www.ece.neu.edu/~specc/sce/sce-tutorial/html/), [pdf](http://www.ece.neu.edu/~specc/sce/sce-tutorial/sce-tutorial.pdf), (original [link](http://users.ece.utexas.edu/~gerstl/publications/TR-03-41.tutorial.pdf), Tutorial errata [link](http://class.ee.iastate.edu/cpre588/documents/other/sce-tutorial-errata.pdf))
+*   SCE Tutorial [html](http://www.ece.neu.edu/~specc/sce/sce-tutorial/html/), [pdf](http://www.ece.neu.edu/~specc/sce/sce-tutorial/sce-tutorial.pdf), (original [link](http://users.ece.utexas.edu/~gerstl/publications/TR-03-41.tutorial.pdf), Tutorial errata [link](http://users.ece.utexas.edu/~gerstl/ee382n_f17/docs/SCE_Tutorial_Errata.pdf))
 *   Integrated processors with Instruction Set Simulators [[processors]]
 *   Automatically execute refinement through Makefiles or the GUI tester application [[refinementAutomation]]
 *   Creating an own database module [[SCEDB]]
