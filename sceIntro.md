@@ -6,8 +6,8 @@ This page leads through the first steps of using the SCE environment.
 
 ## Prerequisites
 
-*   Local or remote working on a machine with SCE installed ([link](https://nuforge.coe.neu.edu/gf/project/support/wiki/?pagename=RemoteAccess)). Ensure that graphical output is enabled ([link](https://nuforge.coe.neu.edu/gf/project/support/wiki/?&pageid=242#remoteX11))
-*   Environment setup for SpecC/SCE usage, **needed on every login**. See Setting Up Environment [link](https://nuforge.coe.neu.edu/gf/project/specc/wiki/?&pageid=158)
+*   Local or remote working on a machine with SCE installed. Ensure that graphical output is enabled
+*   Environment setup for SpecC/SCE usage, **needed on every login**. See Setting Up Environment [link](https://github.com/neu-ece-esl/specc/wiki/Intro)
 
 Once the setup file is sourced you are ready to run the SpecC reference compiler ‘scc’ at your command line. You can get help on the command line options of the SpecC compiler and any of the ‘sir_xxx’ tools by using ‘man <_command_>’. The installation directory of the SpecC tool set can be accessed using the environment variable ‘$SPECC’.
 
