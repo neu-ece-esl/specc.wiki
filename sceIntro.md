@@ -24,7 +24,7 @@ This will open the SCE window. You can get online help at any time through the h
 
 The SCE tutorial ([html](http://www.ece.neu.edu/%7Especc/sce/sce-tutorial/html/), [pdf](http://www.ece.neu.edu/%7Especc/sce/sce-tutorial/sce-tutorial.pdf)) guides you through the SCE environment by use an example design. Throughout the tutorial you will design a GSM Voice Transcoder (Vocoder) application for mobile cellphone application. Follow the instructions below to get started with the tutorial.
 
-1.  Setup the environment ([link](https://nuforge.coe.neu.edu/gf/project/support/wiki/?pagename=RemoteAccess))
+1.  Setup the environment ([link](https://github.com/neu-ece-esl/specc/wiki/Intro))
 2.  The tutorial needs about 200MB of disk space for completion. Please ensure that you have sufficient space in your home directory before starting.
 3.  Create the demo setup:
 
